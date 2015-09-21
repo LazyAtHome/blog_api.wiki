@@ -5,8 +5,8 @@ base_path: /users
 ### 1.1. login
 url:/login
 request_method:post
-request:{userName,password}
-reponse:user:{userName:'',email:'',cryptedPassword:'',role:'',accessToken:''}
+request:{userName,password} 
+reponse:user:{userName:'',email:'',cryptedPassword:'',role:'',accessToken:''} 
 
 ### 1.2. logout
 url:/logout
