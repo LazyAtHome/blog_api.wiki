@@ -40,25 +40,25 @@ base_path: /posts
 - request:{title:'',content:''} or {title:'',content:'',isPrivate:'true/false'}
 - reponse:{'ok'}
 
-### 2.2 queryAll
-- url:/all
-- request_method:get
-- request:{page:1,limit:10}
-- reponse:{posts:[{title:'',content:'',userId:'',viewCount:''},{}...],pageInfo:{limit:'',page:'',totalCount:''}}
-
-### 2.3 queryByUserId
-- url:/my
-- request_method:get
-- request_header:accessToken
-- request:{page:1,limit:10}
-- reponse:{posts:[{title:'',content:'',userId:'',viewCount:''},{}...],pageInfo:{limit:'',page:'',totalCount:''}}
-
-### 2.4 queryById
+### 2.2 queryById
 - url:/{id}
 - request_method:get
 - request_header:accessToken (only when this post is private)
 - request:{}
 - reponse:{title:'',content:'',userId:'',viewCount:''}
+
+### 2.3 queryAll
+- url:/all
+- request_method:get
+- request:{page:1,limit:10}
+- reponse:{posts:[{title:'',content:'',userId:'',viewCount:''},{}...],pageInfo:{limit:'',page:'',totalCount:''}}
+
+### 2.4 queryByUserId
+- url:/my
+- request_method:get
+- request_header:accessToken
+- request:{page:1,limit:10}
+- reponse:{posts:[{title:'',content:'',userId:'',viewCount:''},{}...],pageInfo:{limit:'',page:'',totalCount:''}}
 
 ### 2.5 update
 - url:/{id}
