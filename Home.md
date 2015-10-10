@@ -318,7 +318,7 @@ Content-Type:application/json
 ### base_path: /search
 
 ### 4.1 search
-- url: /my?page=1&limit=10&q=xxx&by=title (by=title/content/tag)
+- url: ?page=1&limit=10&q=xxx&by=title (by=title/content/tag)
 - request_method: get
 - reponse:
 ```
